@@ -20,3 +20,5 @@ Click **Try sample data** on the empty Overview to explore, then **Use my data**
 Your records live in the local `data/` folder. Download a backup from **Settings**.
 
 [Guide](docs/guide.md) · [CSV formats](docs/guide.md#csv-formats) · [Changelog](CHANGELOG.md)
+
+![Gregular Ledger’s Overview with fictional transactions, monthly totals, and a chart of what’s left for savings](docs/screenshots/overview.png)

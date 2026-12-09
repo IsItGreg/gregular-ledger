@@ -21,6 +21,8 @@ Start with one month of transactions or practice with the [synthetic Chase fixtu
 
 In the preview, purchases should be negative and incoming money positive. Open **Column mapping & amount signs** to make corrections. Review flags unfamiliar merchants, transaction types, and possible duplicates.
 
+![Preview of a synthetic Chase CSV with signed amounts, row decisions, and the Confirm import button](screenshots/csv-import.png)
+
 If you imported only credit card records, click **Adjust totals** on the Overview to enter take-home income and net contributions. Blank fields use imported totals. In **Settings**, assign spending categories to Needs or Wants.
 
 ## Personal and household views
@@ -44,6 +46,8 @@ Overview and Patterns show **Income mix** by source and timing. Click a breakdow
 ## Looking back at spending
 
 The app focuses on retrospective review: understanding past spending to adjust future choices. **Patterns** shows 3, 6, or 12 completed calendar months, ending at the month you choose. Use the arrows beside **Through** to move the window one month at a time while keeping its length and person filter. **Latest** returns to the most recent completed month; you can also select an ending month directly. It defaults to the six months ending before the current month. It shows recorded monthly averages, category totals, the final month's changes against earlier recorded months, each underlying month, and whole-trip/project totals spanning payment dates.
+
+![Patterns with three completed sample months, average income and spending, and a savings breakdown](screenshots/patterns.png)
 
 Months without transactions or manual totals are shown as missing and excluded from the average, rather than treated as zero. Category averages use the same recorded-month denominator, including zero spending for that category in other recorded months. Activity dates do not prove complete statement coverage; a disclosure shows each account's imported activity dates. These are descriptions of imported history, not forecasts or spending allowances.
 
