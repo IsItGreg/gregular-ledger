@@ -1,0 +1,7 @@
+Transaction Date,Clearing Date,Description,Merchant,Category,Type,Amount (USD)
+10/01/2026,10/02/2026,WHOLE FOODS MARKET,Whole Foods,Groceries,Purchase,42.50
+10/03/2026,10/04/2026,COFFEE PROJECT,Coffee Project,Food,Purchase,6.50
+10/05/2026,10/05/2026,ONLINE PAYMENT THANK YOU,Payment,,Payment,100.00
+10/06/2026,10/07/2026,MERCHANT REFUND,Merchant,,Refund,12.50
+10/03/2026,10/04/2026,COFFEE PROJECT,Coffee Project,Food,Purchase,6.50
+10/08/2026,10/09/2026,AMTRAK TRAIN TICKET,Amtrak,Travel,Purchase,96.00

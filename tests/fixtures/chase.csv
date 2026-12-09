@@ -1,0 +1,7 @@
+Transaction Date,Post Date,Description,Category,Type,Amount,Memo
+10/31/2026,11/02/2026,EXAMPLE GROCERY,Groceries,Sale,-42.50,"Order, picked up"
+11/03/2026,11/04/2026,EXAMPLE COFFEE,Food & Drink,Sale,-6.50,
+11/04/2026,11/04/2026,Payment Thank You - Web,,Payment,100.00,
+11/05/2026,11/06/2026,EXAMPLE STORE RETURN,Shopping,Return,12.50,
+11/06/2026,11/07/2026,ANNUAL MEMBERSHIP FEE,Fees & Adjustments,Fee,-95.00,
+11/07/2026,11/08/2026,EXAMPLE STATEMENT CREDIT,Fees & Adjustments,Adjustment,3.25,

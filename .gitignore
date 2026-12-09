@@ -1,0 +1,41 @@
+# Local application data and copies of generated files
+data/
+raw/
+backups/
+operations/
+simplefin-access
+sources.json
+import-*.json
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Personal statements, spreadsheets, and downloaded backups
+*.[cC][sS][vV]
+*.[tT][sS][vV]
+*.[oO][fF][xX]
+*.[qQ][fF][xX]
+*.[qQ][iI][fF]
+*.[qQ][bB][oO]
+*.[xX][lL][sS]
+*.[xX][lL][sS][xXmMbB]
+*.numbers
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+
+# Synthetic parser fixtures
+!/tests/fixtures/amex.csv
+!/tests/fixtures/apple-overlap.csv
+!/tests/fixtures/apple.csv
+!/tests/fixtures/capital-one-bank.csv
+!/tests/fixtures/capital-one.csv
+!/tests/fixtures/chase.csv
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+test-results/
